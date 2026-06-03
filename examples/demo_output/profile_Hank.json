@@ -1,0 +1,26 @@
+{
+  "name": "Hank",
+  "tagline": "The Frugal Curmudgeon With a Soft Center",
+  "scores": {
+    "openness": 22,
+    "conscientiousness": 64,
+    "extraversion": 28,
+    "agreeableness": 58,
+    "neuroticism": 41
+  },
+  "trait_blurbs": {
+    "openness": "Lowest in the room. Hank is nostalgic for the analog world where 'a key was a key' and a whole chicken cost four bucks. He defends 2009 headphones because they never need charging and treats new conveniences as scams until proven otherwise. He relents only grudgingly, and even then he announces it like a concession, not a discovery.",
+    "conscientiousness": "Above average, but it runs on thrift, not spreadsheets. He parks a mile away and still shows up on time, swears by the percolator, and gives genuinely sound rent advice from thirty years of doing it himself. Reliable and self-sufficient, less about systems and more about not wasting a single dollar.",
+    "extraversion": "Low. He fires off blunt one-liners and signs off with 'Anyway. Goodnight.' He started exactly one conversation across the whole chat and asked zero questions, yet he attends literally everything. He participates from the back of the room and likes it there.",
+    "agreeableness": "Higher than he'd ever admit. Gruff on the surface, complaining about prices and check-in apps, but he shows up to every event, hands Marcus thoughtful wired headphones, and gives away useful advice for free. Then he begs you not to tell anyone. The grump is a costume.",
+    "neuroticism": "Mid, mostly stable. He distrusts the forecast, gripes about charges, and the check-in app error genuinely rattled him for a beat. But the grumbling is a hobby, not real distress. He settles fast and is back to 'fine' before anyone worries."
+  },
+  "read": "Hank is the guy muttering at the back of the group chat who somehow never misses an event. He talks more than you'd think, second only to Theo, but he packs it into 65-character grenades and almost never asks a question. His top words tell the whole story: anyway, good, fine, free, woods. That's a man who has made peace with the world by lowering his expectations and refusing to overpay for anything. He sees a $60 cabin and reminds everyone he has free woods. He sees $14 for a bird and remembers when it was four. Underneath the griping, though, he's the warmest one here. He gave Marcus real headphones, not a gift card, and dropped thirty years of rent wisdom on a kid for nothing, then asked to keep it off the record for the sake of his reputation. That's the tell. Hank performs grumpy because being openly kind feels exposed. He's stable, frugal, dependable, allergic to novelty, and quietly the most present person in the room. Don't tell him I said that.",
+  "receipts": [
+    "Sixty bucks to sleep in the woods. I have woods. They're free.",
+    "Ask for 4. They'll meet you at 6. They always do. I rented for thirty years, kid.",
+    "Fourteen dollars. I remember when a whole bird was four. Anyway.",
+    "Emojis: 4 total at 0.18/msg, all 👍. His top word across the whole chat is 'anyway' (4 uses).",
+    "1 conversation starter and 0 questions across 22 messages, yet active on 10 separate days."
+  ]
+}

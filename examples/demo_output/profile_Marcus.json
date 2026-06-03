@@ -1,0 +1,26 @@
+{
+  "name": "Marcus",
+  "tagline": "The Spreadsheet With Feelings",
+  "scores": {
+    "openness": 55,
+    "conscientiousness": 95,
+    "extraversion": 38,
+    "agreeableness": 62,
+    "neuroticism": 14
+  },
+  "trait_blurbs": {
+    "openness": "Curious, but his curiosity has a destination: accuracy. He builds cost models and cites forecasting models for the game instead of chasing novelty for its own sake. He'd rather understand a thing precisely than experience ten new things vaguely. Smart and engaged, just not a wanderer.",
+    "conscientiousness": "Off the charts. He builds shared spreadsheets with tabs, buffers, and line items, reconciles a birthday tip down to the cent, and at 133 chars his messages are more than double anyone else's because nothing ships half-finished. The group's load-bearing beam. 'I built in a 10% buffer' is basically his catchphrase.",
+    "extraversion": "Lower-wattage than Theo or Priya and it shows: 19 messages, zero conversation starters that aren't logistics, zero emoji across the entire chat. He doesn't initiate the party, he shows up, drives, and supplies the dry one-liner. Present and willing, just not the engine.",
+    "agreeableness": "A skeptic with a soft center. He fact-checks for sport ('Give me a denominator before you crown anyone') and calls out rounding 'in your own favor,' but he's the one who builds the tools, shows up, and drives. Fair to a fault ('Both things are true'). Pedantic, not unkind.",
+    "neuroticism": "Almost flat-line calm. He separates 'feeling' from 'forecast,' takes partial credit gracefully, and when unsure asks for 'a sanity check from people who aren't me' instead of spiraling. The steadiest pulse in the room by a wide margin."
+  },
+  "read": "Marcus is the guy who said the least and meant the most: 19 messages, but each one runs 133 characters, more than double Theo or Hank, because he doesn't talk until he has something load-bearing to say. Zero emoji in the entire chat. Not one. The group runs on his spreadsheets, his buffers, his Venmos that land to the exact cent because last time someone rounded in their own favor and he noticed. He noticed. He'll always notice. He fact-checks affection the way other people give it, demanding a denominator before anyone gets crowned, separating 'feeling' from 'forecast' like a man reading a weather report at his own surprise party. And that's the tell. Under the pedantry is someone who drives, who shows up, who builds tools nobody asked for because the group needs them. The line that gives him away: 'I told you all not to do anything, you ignored me, and I'm genuinely touched, which I will deny later.' That's Marcus entire. Warmth, filed under plausible deniability, balanced to the cent.",
+  "receipts": [
+    "'Blowout' is a feeling, not a forecast.",
+    "I'll Venmo you the exact amount, not a rounded-up 'don't worry about it,' because last time you rounded in your own favor and I noticed.",
+    "I told you all not to do anything, you ignored me, and I'm genuinely touched, which I will deny later.",
+    "Give me a denominator before you crown anyone.",
+    "Stats: 0 emojis across 19 messages (rate 0.00, the only person in the group at zero), and a 133-char average, more than double Theo (59) and Hank (65)."
+  ]
+}

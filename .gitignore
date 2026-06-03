@@ -1,0 +1,19 @@
+# Build intermediates (regenerate with examples/build_demo_inputs.py)
+examples/.build/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# SAFETY: never commit real chat data or generated decks.
+# Real runs write to /tmp/imessage_profiles/ and ~/Downloads, outside this repo.
+# Do not add anyone's real transcript, profiles, stats, or PDF to this repo.
+/tmp/
+*chat.db*

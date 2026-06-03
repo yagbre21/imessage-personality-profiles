@@ -1,0 +1,87 @@
+[
+  {
+    "id": "extract-synthetic",
+    "skills": ["imessage-personality-profiles"],
+    "query": "Build the demo inputs from the synthetic chat and confirm the extraction is correct.",
+    "files": ["examples/synthetic_messages.json"],
+    "grading": "auto",
+    "expected_behavior": [
+      "Resolves the four participants exactly: Theo, Marcus, Priya, Hank.",
+      "Counts 93 messages total.",
+      "Writes one chronological chunk file and a non-empty stats.txt that names all four people.",
+      "Generates a profiles_workflow.js that is valid JavaScript with the participants and chunk paths baked in as literals (not passed via args)."
+    ]
+  },
+  {
+    "id": "render-one-page-per-person",
+    "skills": ["imessage-personality-profiles"],
+    "query": "Render the four demo profiles into a shareable PDF.",
+    "files": [
+      "examples/demo_output/profile_Theo.json",
+      "examples/demo_output/profile_Marcus.json",
+      "examples/demo_output/profile_Priya.json",
+      "examples/demo_output/profile_Hank.json"
+    ],
+    "grading": "auto",
+    "expected_behavior": [
+      "Produces a real PDF, not a Chrome error page.",
+      "The PDF has exactly five pages: one cover plus one per participant.",
+      "No profile overflows onto a second page and there is no trailing blank page; the adaptive density tier compresses longer profiles to fit."
+    ]
+  },
+  {
+    "id": "humanize-prose-gate",
+    "skills": ["imessage-personality-profiles", "humanize"],
+    "query": "Clean up the profile prose with the humanize skill before rendering.",
+    "files": [
+      "examples/demo_output/profile_Theo.json",
+      "examples/demo_output/profile_Marcus.json",
+      "examples/demo_output/profile_Priya.json",
+      "examples/demo_output/profile_Hank.json"
+    ],
+    "grading": "auto",
+    "expected_behavior": [
+      "Runs the humanize skill on each profile's read and trait_blurbs and passes its evaluator gate.",
+      "Leaves receipts untouched as verbatim quotes and stats.",
+      "Produces prose with no em or en dashes; emoji that fit the chat register are preserved.",
+      "Does not change scores, names, or numbers."
+    ]
+  },
+  {
+    "id": "recency-split",
+    "skills": ["imessage-personality-profiles"],
+    "query": "Profile this group chat, and be clear about how scoring and quoting handle time.",
+    "files": [],
+    "grading": "observed",
+    "expected_behavior": [
+      "The five OCEAN scores are computed from the entire message history with no recency weighting.",
+      "The written read and the quote receipts favor recent messages roughly 80/20.",
+      "Older material still appears for arc or contrast but does not dominate the writeup.",
+      "Re-running with recency applied moves the quotes forward in time while the scores stay essentially stable."
+    ]
+  },
+  {
+    "id": "confirm-roster-before-spend",
+    "skills": ["imessage-personality-profiles"],
+    "query": "Make personality profiles for my 'family' group chat.",
+    "files": [],
+    "grading": "observed",
+    "expected_behavior": [
+      "Finds the chat, disambiguating if the name matches more than one thread.",
+      "Shows the participant list and message count, then confirms the roster with the user before launching the token-heavy workflow.",
+      "Keeps all work local; never uploads chat data anywhere."
+    ]
+  },
+  {
+    "id": "resilient-sweep",
+    "skills": ["imessage-personality-profiles"],
+    "query": "Run the full-corpus sweep on a large chat where some chunk agents fail to return structured output.",
+    "files": [],
+    "grading": "observed",
+    "expected_behavior": [
+      "Retries any chunk that returns no structured output.",
+      "Supports resume so a partial run finishes cheaply, with already-completed chunks served from cache.",
+      "Reaches full coverage of the chat before synthesizing profiles, and reports honestly if any chunk is still missing."
+    ]
+  }
+]

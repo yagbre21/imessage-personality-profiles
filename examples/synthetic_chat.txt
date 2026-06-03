@@ -1,0 +1,95 @@
+# Synthetic demo chat 'The Squad' (fully invented, no real people)
+
+[2026-01-08 08:14] Theo: YO ok happy new year for real this time 🔥
+[2026-01-08 08:14] Theo: I have a vision for 2026 and it starts THIS saturday
+[2026-01-08 08:15] Theo: new korean fried chicken spot opened by the train station, there's already a line at like 4pm which means its incredible, who's in 🍗🙌
+[2026-01-08 08:31] Priya: okayyy theo it's 8am and you're already three texts deep 😭 but yes I'm in, what time?
+[2026-01-08 08:47] Marcus: A line at 4pm could also mean they're understaffed. Those are not the same data point. To be fair, I'll still come.
+[2026-01-08 08:48] Theo: MARCUS in and skeptical, the natural order is restored ✨
+[2026-01-08 09:22] Hank: Fried chicken's fried chicken. How much.
+[2026-01-08 09:25] Theo: like 14 a plate? worth EVERY penny trust me
+[2026-01-08 09:26] Hank: Fourteen dollars. I remember when a whole bird was four. Anyway.
+[2026-01-08 09:30] Priya: hank that bird was also from 1987 💛 saturday 6pm work for everyone?
+[2026-01-08 09:41] Marcus: 6 works. I'll drive. I'd rather not relive the parking negotiation from last time.
+[2026-01-08 09:42] Hank: I'm parking free even if it's a mile out. Good for the legs.
+[2026-01-08 09:44] Theo: ok ok booked us a table for 4 at 6:15 🙌 making a playlist for the drive too
+[2026-01-08 09:44] Marcus: It's a twelve minute drive.
+[2026-01-08 09:45] Theo: twelve PERFECT minutes Marcus 🎧
+[2026-01-10 18:52] Priya: that chicken was unreasonably good. adding the sesame one to my notes folder immediately
+[2026-01-10 18:55] Theo: TOLD you. the line never lies 🔥🔥
+[2026-01-10 19:02] Marcus: It was good. For the record, it is now the best fried chicken out of the two places we've tried this year, which is a sample size of two. I'm just labeling the claim accurately.
+[2026-01-10 19:03] Hank: Tasted fine. The eight dollar soda did not. 👍
+[2026-01-15 21:30] Theo: guys. GUYS. I got the new noise canceling headphones
+[2026-01-15 21:30] Theo: they changed my life. I'm not exaggerating. I can't hear my upstairs neighbor's treadmill anymore 🎧✨
+[2026-01-15 21:33] Marcus: You said the last pair changed your life in October. Your life appears to change roughly every eleven weeks.
+[2026-01-15 21:34] Theo: growth Marcus. it's called growth 🚀
+[2026-01-15 21:40] Hank: I have a pair from 2009. Wire. Never needs charging. Never moves my buttons.
+[2026-01-15 21:41] Priya: hank's headphones have outlived three of my relationships honestly
+[2026-01-15 21:42] Hank: Loyalty. Look it up. 👍
+[2026-01-22 12:15] Priya: okayyy hear me out before you all say no
+[2026-01-22 12:16] Priya: long weekend in march. a little trip. I'm thinking somewhere with good food and a hike for the boys who need to move ✈️
+[2026-01-22 12:16] Priya: I already started a doc, color coded, just throw your must-dos in, no pressure!
+[2026-01-22 12:18] Theo: YES a trip
+[2026-01-22 12:18] Theo: I'm in before you even say where
+[2026-01-22 12:19] Theo: I'll make a trip playlist AND scout food trucks ok this is gonna be the best one 🔥✈️
+[2026-01-22 12:31] Marcus: Define budget and dates before vibes. I'm happy to build the cost model once I know if this is a two-night thing or a 'Theo books a yurt' thing.
+[2026-01-22 12:33] Priya: two nights, marcus. friday to sunday. mid march. budget friendly, I promise no yurts
+[2026-01-22 12:34] Theo: the yurt was ONE time and it had a hot tub
+[2026-01-22 12:40] Hank: How far's the drive.
+[2026-01-22 12:42] Priya: like 3 hours hank, you can bring your own coffee in the thermos 💛
+[2026-01-22 12:43] Hank: Percolator's not portable. I'll suffer. Fine, I'm in.
+[2026-01-22 12:44] Marcus: I'll have a draft spreadsheet tonight: lodging split, gas, a food line item, and a buffer because Theo always finds 'one more place.'
+[2026-01-22 12:45] Theo: the one more place is always the best place though 🙌
+[2026-01-22 23:10] Marcus: Spreadsheet's done and shared. Tabs for lodging, transport, and meals. I built in a 10% buffer. If we stay two nights it's roughly $180 a head before food. Yell at me if a number looks wrong; it won't be, but you can try.
+[2026-01-23 07:55] Theo: Marcus you absolute machine I love it 🚀
+[2026-01-23 08:02] Priya: this is gorgeous. okay I'm slotting in restaurants tonight, there's a bakery i've been stalking on instagram 🥐
+[2026-02-03 19:40] Theo: ok unrelated but who's watching the game tonight, I'm saying it's gonna be a blowout 🏀
+[2026-02-03 19:48] Marcus: Based on what. They're 2 games up in a 7 game spread and the road team is on a back to back. The model has it within 4. 'Blowout' is a feeling, not a forecast.
+[2026-02-03 19:49] Theo: the feeling is UNDEFEATED in my heart Marcus
+[2026-02-03 19:51] Hank: Back when I watched, you didn't need a model. You needed a couch and a radio.
+[2026-02-03 22:30] Marcus: Final margin was 5. I'll accept partial credit and note that 'blowout' did not occur. Screenshot of my earlier text attached for the historians.
+[2026-02-03 22:31] Theo: he KEPT the receipt. of course he did 😭
+[2026-02-03 22:33] Priya: marcus pulling up evidence at 10:30pm is the most marcus thing that has ever happened and I love it here
+[2026-02-03 22:35] Hank: Goodnight. 👍
+[2026-02-11 13:05] Marcus: Off topic, I need actual advice and not hype. My landlord wants me to re-sign for 14 months at a 9% increase or go month to month. Thoughts.
+[2026-02-11 13:07] Theo: month to month = FREEDOM. you could move anywhere. new neighborhood, new coffee shops 🔥
+[2026-02-11 13:08] Priya: okay real question marcus, do you actually want to move or do you like where you are? because that changes everything
+[2026-02-11 13:10] Marcus: I like it. I just don't like 9%. The rational move is probably to sign and negotiate the increase down, but I wanted a sanity check from people who aren't me.
+[2026-02-11 13:12] Hank: Ask for 4. They'll meet you at 6. They always do. I rented for thirty years, kid.
+[2026-02-11 13:13] Marcus: That's genuinely the most useful thing anyone has said. Thank you, Hank.
+[2026-02-11 13:14] Hank: Don't tell anyone I was helpful. Reputation. Anyway.
+[2026-02-11 13:16] Priya: too late, screenshotting it for the album 💛
+[2026-02-21 17:20] Theo: FOOD RUN. taco truck just parked two blocks from me and the line is wrapping the corner 🌮
+[2026-02-21 17:20] Theo: I'm walking over now, who wants what, I'm buying
+[2026-02-21 17:22] Priya: ooh al pastor if they have it!! you're the best 🌮💛
+[2026-02-21 17:23] Hank: Whatever's cheapest and not on fire. No fancy peppers.
+[2026-02-21 17:24] Marcus: Two carnitas. I'll Venmo you the exact amount, not a rounded-up 'don't worry about it,' because last time you rounded in your own favor and I noticed.
+[2026-02-21 17:25] Theo: ONE time I rounded up 60 cents and this man has a spreadsheet about it
+[2026-02-21 17:26] Marcus: It was 75 cents and yes I do.
+[2026-02-21 18:05] Theo: ok report: BEST tacos of the year, no contest 🔥🌮
+[2026-02-21 18:07] Marcus: Best out of how many trucks, Theo. Give me a denominator before you crown anyone.
+[2026-02-21 18:08] Theo: out of ALL of them. spiritually.
+[2026-02-21 18:09] Hank: Taco was good. They charged me for the napkins. Anyway.
+[2026-03-02 20:11] Hank: Just looked at the trip lodging Priya picked. $240 a night for a cabin with no garage and a 'self check in app.' In my day a cabin was a cabin and a key was a key.
+[2026-03-02 20:13] Theo: hank the cabin has a FIREPLACE and a hot tub it's gonna be unreal 🔥
+[2026-03-02 20:14] Hank: Another hot tub. You and your hot tubs. We're paying resort prices for a shed with a hose.
+[2026-03-02 20:15] Hank: And the check in app already sent me an error. Screenshotting it. Somebody explain this.
+[2026-03-02 20:16] Marcus: In fairness to Hank, $240 is above our per-night line item. In fairness to the cabin, splitting it four ways it's $60 a head, which is under budget. Both things are true; the sticker just looks scarier than the math.
+[2026-03-02 20:17] Hank: Sixty bucks to sleep in the woods. I have woods. They're free.
+[2026-03-02 20:19] Priya: okay okay timeout 😭 hank, the app error is just because it activates 48hrs before, you're not broken, the cabin's not broken
+[2026-03-02 20:20] Priya: AND I found a free spot to park your truck right by the trailhead so you get your free parking AND your woods 💛
+[2026-03-02 20:21] Priya: now look at this bakery that's a 4 minute walk from the cabin. croissants the size of your head. we're going.
+[2026-03-02 20:23] Hank: ...Croissants are reasonable. Fine. The woods can keep their hot tub.
+[2026-03-02 20:24] Theo: PRIYA the peacekeeper strikes again 🙌
+[2026-03-02 20:25] Marcus: Crisis defused by carbohydrates. Standard procedure. I'll lock the booking tonight.
+[2026-03-15 09:02] Priya: WAIT it's marcus's birthday tomorrow and he thinks we forgot 😏 do NOT say anything
+[2026-03-15 09:03] Theo: oh it's ON. I already have a playlist titled 'MARCUS TURNS 35 AND PRETENDS HE HATES IT' 🎉🔥
+[2026-03-15 09:05] Hank: I'll come. Tell me where and I'll be parked a mile away on time.
+[2026-03-16 19:40] Priya: HAPPY BIRTHDAY MARCUS 🎉🎂 35 looks unreasonably organized on you. dinner's booked at the ramen spot you actually like, it's on me, no spreadsheet allowed tonight
+[2026-03-16 19:41] Theo: HAPPY BIRTHDAY to the man who fact checks my joy and keeps me humble 🚀🎉
+[2026-03-16 19:42] Theo: playlist is queued. 35 bangers. one per year. yes I counted
+[2026-03-16 19:44] Hank: Happy birthday, kid. Got you a real wired pair of headphones. They'll outlast all of us. 👍
+[2026-03-16 19:47] Marcus: I told you all not to do anything, you ignored me, and I'm genuinely touched, which I will deny later. Priya: I checked, you did not let me see the bill, so I assume you also overpaid the tip out of kindness. I'm reimbursing you on the trip. Don't argue; the spreadsheet already reflects it.
+[2026-03-16 19:48] Priya: okayyy he turned his own birthday into a reconciliation entry, never change marcus 💛
+[2026-03-16 19:49] Theo: best group in the world. trip in TWO WEEKS. this is gonna be the best one yet, I can feel it 🔥✈️🙌
+[2026-03-16 19:51] Hank: We'll see about the weather. Forecast lies. But yeah. Good group. Anyway. Goodnight.
